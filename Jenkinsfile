@@ -30,7 +30,7 @@ pipeline {
         stage ("User acceptance") {
             steps {
                 input {
-                    message "Proceed to push main"
+                    message: "Proceed to push main"
                     ok "Yes"
                 }
             }
